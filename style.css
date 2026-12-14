@@ -1,0 +1,198 @@
+.box, .bbox {
+  height: 10px;
+  background-color: brown;
+  width: 10px;
+  display: flex;
+}
+.event {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  font-weight: bold;
+  font-size: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.register {
+  background-color: black;
+  color: white;
+  border-radius: 8px;
+  padding: 10px 15px;
+  display: inline-block;
+}
+.nav {
+  display: flex;
+  gap: 25px;
+  align-items: center;
+  max-width: 100vh
+}
+.nav-done {
+  display: flex;
+  justify-content: space-between;
+  padding: 5px 15px;
+  padding-left: 50px;
+  padding-right: 50px;
+}
+.program {
+  border-style: solid;
+  border-radius: 5px;
+  border-color: black;
+  border-width: 1.5px;
+  padding: 8px 10px;
+}
+.ig {
+  /* display: flex;
+    flex-direction: row-reverse */
+ max-width: fit-content;
+  align-items: center;
+  justify-content: space-around;
+  display: flex;
+  flex-direction: column;
+}
+.code {
+  display: flex;
+  gap: 20%;
+  justify-content: space-between;
+  align-items: center;
+}
+.day {
+  font-family: Bricolage Grotesque;
+  font-size: 25px;
+  padding-left: 50px;
+}
+.hall {
+  height: 500px;
+  width: 1000px;
+  display: flex;
+  justify-self: center;
+  border-radius: 6px;
+}
+.date,
+.time,
+.venue {
+  border-right: 1px solid black;
+  font-family: Arial, Helvetica, sans-serif;
+  display: flex;
+  align-items: center;
+  padding: 20px;
+}
+.bom {
+  display: flex;
+  justify-content: space-around;
+  border-bottom: 1px solid black;
+  border-width: 1px;
+  height: fit-content;
+}
+.entity {
+  display: flex;
+  padding: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  align-items: center;
+}
+.date,
+.time,
+.venue,
+.entity {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  font-weight: 500;
+}
+.speak {
+  font-family: Bricolage Grotesque;
+  font-weight: bold;
+}
+.bom2 {
+  padding-top: 70px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-right: 30px;
+  padding-left: 75px;
+}
+div img {
+  height: 350px;
+  width: 300px;
+  border-radius: 12px;
+}
+.photowrap {
+  display: flex;
+  justify-content: space-around;
+}
+.web,
+h2 {
+  font-family: Bricolage Grotesque;
+  font-weight: bold;
+}
+.ht {
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 2px;
+  color: rgb(128, 128, 128);
+}
+.tink {
+  display: flex;
+  gap: 20px;
+  padding-left: 40px;
+}
+.nm {
+  display: flex;
+  border-top: 1px solid black;
+  height: fit-content;
+  font-family: Arial, Helvetica, sans-serif;
+  color: rgb(160, 160, 160);
+  border-width: 1px;
+  gap: 160px;
+  padding-top: 10px;
+}
+.programme-layout {
+  display: flex;
+  gap: 50px;
+  max-width: 900px;
+  margin: 0 auto;
+  align-items: center;
+}
+
+.programme,
+.programme-photo {
+  width: 50%;
+  font-family: Arial, Helvetica, sans-serif;
+  
+}
+
+.mm {
+  display: flex;
+  gap: 40px;
+  padding: 15px 0;
+   border-top: 1px solid #ddd;
+  border-bottom: 1px solid #ddd;
+  color: #777;
+}
+
+.mm > span {
+  width: 60px;
+}
+
+.mm h5 {
+  margin: 0 0 6px;
+  color: #222;
+}
+
+.current-time {
+  color: #c7471d;
+  font-weight: bold;
+  display: flex;
+  gap: 10px;
+}
+
+
+.programme-photo img {
+  width: 490px;
+  height: 430px;
+  border-radius: 10px;
+  
+
+
+}
+
+.programme-photo span {
+  color: #999;
+}
